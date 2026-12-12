@@ -1,0 +1,35 @@
+{
+  "name": "PHLEND · Personal Loans",
+  "short_name": "PHLEND",
+  "description": "Borrow against your approved PHLEND credit limit and get funds sent to your e-wallet or bank.",
+  "id": "/",
+  "start_url": "/app",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#F4F8FD",
+  "theme_color": "#0A87FF",
+  "lang": "en-PH",
+  "categories": ["finance", "business"],
+  "icons": [
+    {
+      "src": "https://base44.app/api/apps/6b14d0da0fbc5678fdb8771c/files/mp/public/6b14d0da0fbc5678fdb8771c/41aea5815b95f84999c5a749016b2251_phloan-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://base44.app/api/apps/6b14d0da0fbc5678fdb8771c/files/mp/public/6b14d0da0fbc5678fdb8771c/6679bec31b985530a71bb0c6fa1ca9e9_phloan-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://base44.app/api/apps/6b14d0da0fbc5678fdb8771c/files/mp/public/6b14d0da0fbc5678fdb8771c/6679bec31b985530a71bb0c6fa1ca9e9_phloan-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
